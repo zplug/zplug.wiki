@@ -2,4 +2,4 @@
 
 A next generation plugin manager for zsh
 
-- [Example zshrc](https://github.com/b4b4r07/zplug/wiki/zshrc)
+- [Configuring zplug](https://github.com/b4b4r07/zplug/wiki/Configurations)
