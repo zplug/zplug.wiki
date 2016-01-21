@@ -321,4 +321,5 @@ zplug load --verbose
 - [YOwatari/dotfiles](https://github.com/YOwatari/dotfiles/blob/707602e0b6815ea11c41e2dd5455554997fa6a0a/.cider/symlinks/zsh/.zshrc)
 - [miy4/dotfiles](https://github.com/miy4/dotfiles/blob/1227c28d6c4bab288f7aec2f730ae1b61dfaa081/zshrc#L260-L283)
 - [tasuten/dotfiles](https://github.com/tasuten/dotfiles/blob/2f1e1ccd5498228b01e53f2ed6ea73f02ec4a78e/.zshrc#L133-L151)
+- [Benoth/dotfiles](https://github.com/Benoth/dotfiles/blob/dd31ac680ff88308fa85bb4d28e99ccfc8f18d52/zsh/zplug.zsh)
 - ...
