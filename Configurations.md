@@ -176,7 +176,7 @@ zplug "petdance/ack2",      as:command, at:2.14
 ```
 
 ### `if` tag
-Source or add to `$PATH` only if the conditions are met.
+Install (and use) the package only if the conditions are met.
 
 #### Examples
 ```zsh
