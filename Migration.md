@@ -48,6 +48,8 @@ v1 | v2
 `file` | `rename-to`
 `commit` | Merged into `at`
 (None) | `lazy`
+`do` | `hook-build`
+(None) | `hook-load`
 
 ### Subcommands
 v1 | v2
