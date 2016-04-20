@@ -171,6 +171,8 @@ Default value: `github`
 * `local`
     - have zplug manage files on your local file system
 
+Note that with `from:gh-r`, zplug tries to guess the file to use from your OS and architecture. If that doesn't work out well, please use the `use` tag to explicitly tell zplug which file to use.
+
 #### Examples
 * [peco/peco](https://github.com/peco/peco)
     - Simplistic interactive filtering tool
@@ -218,7 +220,7 @@ zplug "lib/clipboard", from:oh-my-zsh, if:"[[ $OSTYPE == *darwin* ]]"
 
 ### `rename-to` tag
 Use this tag if you have a specific name that you want to install the package
-as.
+as. This tag should be used only with `as:command`.
 
 #### Examples
 * [b4b4r07/emoji-cli](https://github.com/b4b4r07/emoji-cli)
