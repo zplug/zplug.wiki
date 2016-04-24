@@ -324,7 +324,7 @@ zplug "plugins/golang", from:oh-my-zsh, ignore:oh-my-zsh.sh, nice:10
 zplug "plugins/adb", from:oh-my-zsh
 ```
 
-### `ignore` tag
+### `depth` tag
 The number of commits to include in the cloned repository. 0 means the whole history.
 
 #### Examples
