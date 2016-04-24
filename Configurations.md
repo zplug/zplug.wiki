@@ -18,6 +18,7 @@ you with a sample `.zshrc` to get you started with your customization.
     * [`lazy`](#lazy-tag)
     * [`nice`](#nice-tag)
     * [`ignore`](#ignore-tag)
+    * [`depth`](#depth-tag)
 * [Sample `.zshrc`](#sample-zshrc)
 
 ## Basic usage
@@ -323,6 +324,13 @@ zplug "plugins/golang", from:oh-my-zsh, ignore:oh-my-zsh.sh, nice:10
 zplug "plugins/adb", from:oh-my-zsh
 ```
 
+### `ignore` tag
+The number of commits to clone with the repository. 0 means the whole history.
+
+#### Examples
+```zsh
+zplug "zsh-users/zsh-completions", depth:1
+```
 
 ## Sample `.zshrc`
 This is an example `.zshrc` for zplug that demonstrates the use of various
