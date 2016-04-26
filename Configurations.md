@@ -19,6 +19,7 @@ you with a sample `.zshrc` to get you started with your customization.
     * [`nice`](#nice-tag)
     * [`ignore`](#ignore-tag)
     * [`depth`](#depth-tag)
+* [Using zstyle](#using-zstyle)
 * [Sample `.zshrc`](#sample-zshrc)
 
 ## Basic usage
@@ -332,16 +333,37 @@ The number of commits to include in the cloned repository. 0 means the whole his
 zplug "zsh-users/zsh-completions", depth:1
 ```
 
+## Using `zstyle`
+You can use zstyle to change the default values for each tag. The format is:
+
+```zsh
+zstyle ":zplug:tag" tag_name new_default_value
+```
+
+For example, if you have a lot of commands and not so many plugins, (i.e. if you find yourself specifying `as:command` often), you can do:
+
+```zsh
+zstyle ":zplug:tag" as command
+```
+
+You can also specify what options to enable in sub shells. Sub shells are used when expanding glob expressions. If you want to use the extended_glob for example, you can do:
+
+```zsh
+zstyle ":zplug:config:setopt" only_subshell extended_glob
+```
+
+If you set `:zplug:config:setopt same_curshell` to a truthy value (i.e. `true`, `1`, `yes`), zplug will enable the options enabled at the point of sourcing zplug (i.e. at the point of `source $ZPLUG_HOME/init.zsh`).
+
 ## Sample `.zshrc`
 This is an example `.zshrc` for zplug that demonstrates the use of various
 tags.
 
 ```zsh
 # Check if zplug is installed
-[[ -d ~/.zplug ]] || {
-  git clone https://github.com/b4b4r07/zplug ~/.zplug
-  source ~/.zplug/init.zsh && zplug update --self
-}
+if [[ -d ~/.zplug ]]; then
+    git clone https://github.com/b4b4r07/zplug ~/.zplug
+    source ~/.zplug/init.zsh && zplug update --self
+fi
 
 # Essential
 source ~/.zplug/init.zsh
