@@ -37,7 +37,7 @@ download zplug automatically if it's not installed.
 ```zsh
 # Check if zplug is installed
 [[ -d ~/.zplug ]] || {
-  git clone https://github.com/b4b4r07/zplug ~/.zplug
+  git clone https://github.com/zplug/zplug ~/.zplug
   source ~/.zplug/init.zsh && zplug update --self
 }
 
@@ -361,7 +361,7 @@ tags.
 ```zsh
 # Check if zplug is installed
 if [[ -d ~/.zplug ]]; then
-    git clone https://github.com/b4b4r07/zplug ~/.zplug
+    git clone https://github.com/zplug/zplug ~/.zplug
     source ~/.zplug/init.zsh && zplug update --self
 fi
 
