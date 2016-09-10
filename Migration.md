@@ -21,7 +21,7 @@ Well, here's why! zplug...
 
 antigen                                            | zplug
 ---                                                | ---
-`source ~/.antigen/antigen.zsh`                    | `source ~/.zplug/zplug`
+`source ~/.antigen/antigen.zsh`                    | `source ~/.zplug/init.zsh`
 `antigen bundle zsh-users/zsh-syntax-highlighting` | `zplug zsh-users/zsh-syntax-highlighting`
 `antigen bundle zsh-users/zsh-completions`         | `zplug zsh-users/zsh-completions`
 `antigen apply`                                    | `zplug load`
@@ -30,7 +30,7 @@ antigen                                            | zplug
 
 zgen                                               | zplug
 ---                                                | ---
-`source ~/.zgen/zgen.zsh`                          | `source ~/.zplug/zplug`
+`source ~/.zgen/zgen.zsh`                          | `source ~/.zplug/init.zsh`
 `zgen load zsh-users/zsh-syntax-highlighting`      | `zplug zsh-users/zsh-syntax-highlighting`
 `zgen oh-my-zsh` <br> `zgen oh-my-zsh plugins/git` | `zplug plugins/git, from:oh-my-zsh`
 `zgen update`                                      | `zplug update`
