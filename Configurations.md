@@ -395,4 +395,5 @@ zplug load --verbose
 - [tasuten/dotfiles](https://github.com/tasuten/dotfiles/blob/2f1e1ccd5498228b01e53f2ed6ea73f02ec4a78e/.zshrc#L133-L151)
 - [Benoth/dotfiles](https://github.com/Benoth/dotfiles/blob/dd31ac680ff88308fa85bb4d28e99ccfc8f18d52/zsh/zplug.zsh)
 - [yous/dotfiles](https://github.com/yous/dotfiles/blob/e71898e616deada6d962b667302e6c3cf486b04a/zshrc#L49-L77)
+- [atwright147/dotfiles](https://github.com/atwright147/dotfiles/blob/master/.zshrc)
 - ...
