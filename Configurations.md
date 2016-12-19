@@ -145,7 +145,7 @@ pattern `*.zsh` or if there are directories that you want to add to your `$PATH`
 # Source a file that isn't a .zsh file
 zplug "rupa/z", use:z.sh
 # Specify relative directory to add to $PATH
-zplug "rcmdnk/sentaku", as:command, use:bin
+zplug "rcmdnk/sentaku", as:command, use:"bin/*"
 # Source someone else's zshrc
 zplug "tcnksm/docker-alias", use:zshrc
 # Use someone else's commands
